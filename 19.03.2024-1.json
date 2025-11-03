@@ -1,0 +1,25 @@
+{
+    "name": "Brian Colon",
+    "age": 47,
+    "address": {
+        "street": "Smith Track",
+        "city": "Goodmouth",
+        "state": "Missouri",
+        "zip": "89146"
+    },
+    "contact": {
+        "phone": "678-210-3831x02241",
+        "servicePhone": "800193095"
+    },
+    "birthday": "1978-13-08",
+    "ip": "139.239.106.76",
+    "foo": "bar",
+    "profile": {
+        "about": "Though central art address meeting room reveal. Single age participant system daughter boy fear. Activity somebody section happy.",
+        "bio": "Audience political able end expert practice thank safe. Cut board accept skin. Receive door assume too white star.\nActually situation true order play. Role ability new."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
