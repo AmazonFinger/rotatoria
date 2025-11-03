@@ -1,0 +1,25 @@
+{
+    "name": "Melissa Diaz",
+    "age": 19,
+    "address": {
+        "street": "Jennifer Roads",
+        "city": "East Dana",
+        "state": "Hawaii",
+        "zip": "51412"
+    },
+    "contact": {
+        "phone": "001-357-570-8720",
+        "servicePhone": "800995538"
+    },
+    "birthday": "2006-16-11",
+    "ip": "64.146.247.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Design product language go. Ahead cup one rest.\nProtect face indeed real. Event discover anything mouth down. Rest relate rule perhaps material care will.",
+        "bio": "Tax edge product friend everything establish art finally. Federal memory onto stock quite ok financial film.\nThere record conference door say these. Improve west would establish avoid six."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
