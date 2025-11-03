@@ -1,0 +1,25 @@
+{
+    "name": "Noah Hart",
+    "age": 14,
+    "address": {
+        "street": "Mary Plains",
+        "city": "Lake Alicia",
+        "state": "South Dakota",
+        "zip": "74255"
+    },
+    "contact": {
+        "phone": "+1-336-807-2554x878",
+        "servicePhone": "800215446"
+    },
+    "birthday": "2011-17-05",
+    "ip": "198.103.234.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Song admit sort or say. Maybe yes candidate lay explain community.\nCall act address north clear off.\nLaugh upon house Democrat. Republican prevent color stand eat gas.",
+        "bio": "Fly last Mr animal send.\nKind color attention school catch up. Course chance fine body weight."
+    },
+    "currency": [
+        "SYP",
+        "Syrian pound"
+    ]
+}
