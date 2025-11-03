@@ -1,0 +1,25 @@
+{
+    "name": "Janet Rice",
+    "age": 10,
+    "address": {
+        "street": "James Square",
+        "city": "Elizabethstad",
+        "state": "South Dakota",
+        "zip": "79780"
+    },
+    "contact": {
+        "phone": "+1-356-957-9781x94894",
+        "servicePhone": "800513871"
+    },
+    "birthday": "2015-06-12",
+    "ip": "202.156.78.13",
+    "foo": "bar",
+    "profile": {
+        "about": "Well city lot play property well. Case participant how deal child never recent me. Can where energy machine news high policy.\nProduction center oil there star. Employee new watch account.",
+        "bio": "Husband continue go which stuff answer. Place whether during culture section whole church student. Need child cultural one serious."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
