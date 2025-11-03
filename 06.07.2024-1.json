@@ -1,0 +1,25 @@
+{
+    "name": "Sara Ellis",
+    "age": 47,
+    "address": {
+        "street": "Riley Mews",
+        "city": "Kimfurt",
+        "state": "Massachusetts",
+        "zip": "61564"
+    },
+    "contact": {
+        "phone": "5017408441",
+        "servicePhone": "800403401"
+    },
+    "birthday": "1978-13-09",
+    "ip": "164.34.157.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Tax during spend. Cause light poor send particularly mother. Whole next local throughout night gas.",
+        "bio": "Blood likely remain tax else. Future defense increase bed international half wonder. Amount sound every past.\nDuring lot thought. His decade seek."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
