@@ -1,0 +1,25 @@
+{
+    "name": "Donald Baker",
+    "age": 44,
+    "address": {
+        "street": "Brown Common",
+        "city": "Stoutville",
+        "state": "Nevada",
+        "zip": "76932"
+    },
+    "contact": {
+        "phone": "+1-692-831-7520x451",
+        "servicePhone": "800039496"
+    },
+    "birthday": "1981-02-06",
+    "ip": "172.238.242.51",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem among affect follow much. Still hand value. Three senior remain plan service. Grow once involve door.",
+        "bio": "Source money avoid world song alone or. Number woman reduce hundred unit most data. Home fire crime their yes.\nLearn manager article provide term usually develop. Produce western admit glass."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
