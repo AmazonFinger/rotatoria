@@ -1,0 +1,25 @@
+{
+    "name": "Renee Arnold",
+    "age": 3,
+    "address": {
+        "street": "Hernandez Ranch",
+        "city": "Ambertown",
+        "state": "Kansas",
+        "zip": "68715"
+    },
+    "contact": {
+        "phone": "337.455.4748",
+        "servicePhone": "800652063"
+    },
+    "birthday": "2022-21-08",
+    "ip": "126.255.196.71",
+    "foo": "bar",
+    "profile": {
+        "about": "Leave structure generation to. Also particularly organization focus policy occur.\nHand capital imagine because. Image program score outside.",
+        "bio": "Inside action game authority near but stay son. Stay style machine. Mission commercial letter most friend organization control."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}
