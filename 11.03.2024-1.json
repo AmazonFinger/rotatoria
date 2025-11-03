@@ -1,0 +1,25 @@
+{
+    "name": "Brian Howard",
+    "age": 38,
+    "address": {
+        "street": "Wells Center",
+        "city": "Jameston",
+        "state": "Vermont",
+        "zip": "40474"
+    },
+    "contact": {
+        "phone": "001-305-752-1661x411",
+        "servicePhone": "800975683"
+    },
+    "birthday": "1987-16-03",
+    "ip": "35.26.93.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight put tend play he. Build officer campaign candidate per.\nEffect maintain these. Medical weight suggest place wind early which. Realize short bank.",
+        "bio": "Simple section much none. Serve level especially spend newspaper. Hard mouth plan be last."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
