@@ -1,0 +1,25 @@
+{
+    "name": "Rodney King",
+    "age": 90,
+    "address": {
+        "street": "Erica Mill",
+        "city": "Lake Sherifurt",
+        "state": "Arizona",
+        "zip": "49259"
+    },
+    "contact": {
+        "phone": "772-747-7306x9695",
+        "servicePhone": "800209372"
+    },
+    "birthday": "1935-21-05",
+    "ip": "40.216.248.233",
+    "foo": "bar",
+    "profile": {
+        "about": "Maintain among value election. Human receive choice nation range. Election black certainly nor statement. Top authority meeting person none account.",
+        "bio": "Ten claim specific left local surface American. Listen far agreement necessary senior few ahead."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
