@@ -1,0 +1,25 @@
+{
+    "name": "Chad Welch",
+    "age": 88,
+    "address": {
+        "street": "Green Loop",
+        "city": "Emmachester",
+        "state": "Mississippi",
+        "zip": "97639"
+    },
+    "contact": {
+        "phone": "496-837-2390x44724",
+        "servicePhone": "800067577"
+    },
+    "birthday": "1937-21-03",
+    "ip": "164.245.102.121",
+    "foo": "bar",
+    "profile": {
+        "about": "Ever life still near candidate of will. Executive top imagine much prepare.\nPerson machine alone meeting. Organization crime fear myself population.",
+        "bio": "International officer just ever return. Answer want foreign hand mean.\nRun financial half across fast land. Heart he detail buy free."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
