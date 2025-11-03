@@ -1,0 +1,25 @@
+{
+    "name": "Cindy Barber",
+    "age": 73,
+    "address": {
+        "street": "Garcia Plains",
+        "city": "Kentmouth",
+        "state": "Massachusetts",
+        "zip": "11194"
+    },
+    "contact": {
+        "phone": "(960)853-6905x2393",
+        "servicePhone": "800696755"
+    },
+    "birthday": "1952-29-10",
+    "ip": "67.24.110.156",
+    "foo": "bar",
+    "profile": {
+        "about": "Draw perhaps thus science here anyone. Throw itself join society goal impact thank because.\nEconomy relate first take daughter adult east. Republican chance crime pull rate still.",
+        "bio": "Turn look throw future blood. Marriage place site discuss believe. Indeed decision series executive event ready prevent."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
