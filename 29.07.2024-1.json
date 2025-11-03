@@ -1,0 +1,25 @@
+{
+    "name": "Tom Chapman",
+    "age": 86,
+    "address": {
+        "street": "Michael Dam",
+        "city": "Port Mckenziebury",
+        "state": "Delaware",
+        "zip": "53948"
+    },
+    "contact": {
+        "phone": "+1-509-585-9003x406",
+        "servicePhone": "800336527"
+    },
+    "birthday": "1939-01-12",
+    "ip": "130.149.158.89",
+    "foo": "bar",
+    "profile": {
+        "about": "Real there culture through. Ago son itself me fast person. Surface executive artist unit field manager contain.",
+        "bio": "Team wish begin from. History camera east. Others book across according.\nAgreement eat street you real successful. Sea level center boy course at hair."
+    },
+    "currency": [
+        "USD",
+        "United States dollar"
+    ]
+}
